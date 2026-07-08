@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños, Mi Amor! ❤️</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #fff5f5;
+            color: #4a4a4a;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffb6c1;
+            padding: 20px;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        /* --- MENÚ DE NAVEGACIÓN --- */
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: #ff4d6d;
+        }
+
+        /* --- SECCIONES --- */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            display: none; /* Oculta todas las secciones por defecto */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Sección activa (la que se muestra) */
+        section.active {
+            display: block;
+        }
+
+        h2 {
+            color: #ff4d6d;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        /* --- GALERÍA DE FOTOS --- */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Animación de aparición */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>¡Feliz Cumpleaños! 🎂</h1>
+        <nav>
+            <a onclick="mostrarSeccion('inicio')">Inicio</a>
+            <a onclick="mostrarSeccion('historia')">Nuestra Historia</a>
+            <a onclick="mostrarSeccion('galeria')">Momentos</a>
+            <a onclick="mostrarSeccion('carta')">Mi Carta</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <!-- SECCIÓN 1: INICIO -->
+        <section id="inicio" class="active">
+            <h2>¡Muchas Felicidades, Amor! ❤️</h2>
+            <p>Hoy es un día súper especial porque nació la persona que me hace más feliz en el mundo.</p>
+            <p>He preparado esto para recordarte lo mucho que te quiero y celebrar tu día. ¡Espero que te saque una sonrisa! 😊</p>
+            <span style="font-size: 4rem;">🎉🎈🎁</span>
+        </section>
+
+        <!-- SECCIÓN 2: NUESTRA HISTORIA -->
+        <section id="historia">
+            <h2>Nuestra Historia 👩‍❤️‍👨</h2>
+            <p><strong>El día que empezó todo:</strong> Nunca imaginé que ese día, estando en la playa de hh, conocería al amor de mi vida, y hoy en día aún pienso que, sin saberlo, ese día fui la persona más afortunada del mundo. Gracias, amor, por dejarme acompañarte todo este tiempo, por todo el tiempo que me dedicas y lo feliz que me haces. Me encantó conocerte en persona, eres tal y como imaginaba y puedo decir que me enamoraste aún más después de este viaje. Espero poder seguir contigo muchisísisimos más cumpleaños, poder compartirlo contigo en persona a pesar de que esta vez no se haya podido, y que cada día que pase a tu lado te sientas un poquito más querida que el anterior.</p>
+            <p>Desde que te conocí, cada día a tu lado ha sido una aventura increíble. ¡Gracias por ser mi compañera de vida!</p>
+        </section>
+
+        <!-- SECCIÓN 3: GALERÍA DE FOTOS (Corregida) -->
+        <section id="galeria">
+            <h2>Nuestros Momentos Favoritos 📸</h2>
+            <p>Un pequeño viaje por algunos de nuestros mejores recuerdos juntos:</p>
+            <div class="galeria">
+                <img src="foto1.jpeg" alt="Momento 1">
+                <img src="foto2.jpeg" alt="Momento 2">
+                <img src="foto3.jpeg" alt="Momento 3">
+                <img src="foto4.jpeg" alt="Momento 4">
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: CARTA -->
+        <section id="carta">
+            <h2>Mi Carta Para Ti ✍️</h2>
+            <p>Querida Mireya,</p>
+            <p>Primero de todo, ¡felicidades, mi amor! Espero que hayas disfrutado mucho de tu día. Se me acaban las palabras para describir lo increíble que eres, amor; eres la chica más bonita del mundo y nunca me cansaré de recordártelo. Estoy muy orgulloso de tenerte a mi lado, gracias por dejarme entrar en tu vida, por dejarme conocer a tu familia y amigos. Me haces sentir súper querido y seguro a tu lado. T'estimo amb tot el meu cor la meva princesa. ❤️❤️</p>
+            <p>Siempre tuyo,<br><strong>Fran</strong></p>
+        </section>
+
+    </div>
+
+    <footer>
+        Hecho con ❤️ por tu Diablo :P
+    </footer>
+
+    <script>
+        function mostrarSeccion(idSeccion) {
+            // Selecciona todas las secciones y les quita la clase 'active' (las oculta)
+            const secciones = document.querySelectorAll('section');
+            secciones.forEach(sec => sec.classList.remove('active'));
+
+            // Añade la clase 'active' solo a la sección que queremos ver
+            document.getElementById(idSeccion).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
